@@ -1,0 +1,9 @@
+[Event "LearnChess RL Self-Play"]
+[Site "Localhost"]
+[Date "2026.05.17"]
+[Round "1"]
+[White "AlphaZeroNet"]
+[Black "AlphaZeroNet"]
+[Result "1/2-1/2"]
+
+1. g2g4 g8f6 2. c2c4 h7h6 3. b2b4 a7a5 4. d1c2 d7d5 5. c2d3 c8f5 6. d3h3 g7g6 7. f2f3 e8d7 8. h3g3 b7b6 9. g3f2 f5e6 10. d2d4 f6h5 11. f2g3 a8a6 12. g3g2 b6b5 13. c1b2 b8c6 14. f3f4 f7f5 15. c4b5 h5f4 16. b5a6 h8g8 17. a6a7 g8h8 18. a7a8n h8g8 19. a8c6 d7c6 20. g4f5 g8h8 21. f5e6 h8g8 22. b4a5 g8h8 23. a5a6 h8g8 24. a6a7 g8h8 25. a7a8n d8a8 26. h2h4 h8g8 27. h4h5 g8h8 28. h5g6 h8g8 29. g6g7 g8h8 30. g7f8n h8g8 31. f8h6 g8h8 32. h6g7 h8g8 33. g7h6 g8h8 34. h6g7 h8g8 35. g7h6 g8h8 36. h6g7 h8g8 37. g7h6 g8h8 38. h6g7 h8g8 39. g7h6 g8h8 40. h6g7 h8g8 41. g7h6 g8h8 42. h6g7 h8g8 43. g7h6 g8h8 44. h6g7 h8g8 45. g7h6 g8h8 46. h6g7 h8g8 47. g7h6 g8h8 48. h6g7 h8g8 49. g7h6 g8h8 50. h6g7 h8g8 51. g7h6 g8h8 52. h6g7 h8g8 53. g7h6 g8h8 54. h6g7 h8g8 55. g7h6 g8h8 56. h6g7 h8g8 57. g7h6 g8h8 58. h6g7 h8g8 59. g7h6 g8h8 60. h6g7 h8g8 61. g7h6 g8h8 62. h6g7 h8g8 63. g7h6 g8h8 64. h6g7 h8g8 65. g7h6 g8h8 66. h6g7 h8g8 67. g7h6 g8h8 68. h6g7 h8g8 69. g7h6 g8h8 70. h6g7 h8g8 71. g7h6 g8h8 72. h6g7 h8g8 73. g7h6 g8h8 74. h6g7 h8g8 75. g7h6 g8h8 76. h6g7 h8g8 77. g7h6 g8h8 78. h6g7 h8g8 79. g7h6 g8h8 80. h6g7 h8g8 81. g7h6 1/2-1/2

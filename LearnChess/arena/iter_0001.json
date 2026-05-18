@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "timestamp": "2026-05-17T20:30:22.1220401\u002B02:00",
+  "totalGames": 10,
+  "whiteWins": 0,
+  "blackWins": 0,
+  "draws": 10,
+  "avgGameLength": 145.5,
+  "avgLoss": 0,
+  "selfPlayTime": 554.5292657,
+  "trainingTime": 22.9951835,
+  "totalTime": 577.7463516
+}
